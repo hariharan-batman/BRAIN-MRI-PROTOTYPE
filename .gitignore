@@ -1,0 +1,57 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# Backend runtime artifacts
+backend/uploads/*
+backend/outputs/*
+backend/models/*
+!backend/uploads/.gitkeep
+!backend/outputs/.gitkeep
+!backend/models/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Additional ignores for backend and frontend
+# Backend Python environment
+backend/.venv/
+backend/.env
+# Python test/cache artifacts
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.coverage
+backend/coverage/
+# Backend log files
+backend/*.log
+# Frontend environment and cache files
+frontend/.env
+frontend/.env.*
+frontend/.npm
+frontend/npm-debug.log
+frontend/yarn-error.log
+frontend/.cache
+frontend/.vite
+
+# Root level Python virtual environments
+.venv/
+.venv-1/
+# Root level environment files
+.env
+.env.*
+# IDE and editor artefacts
+.idea/
+# Test and coverage artefacts
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+# Miscellaneous
+*.log

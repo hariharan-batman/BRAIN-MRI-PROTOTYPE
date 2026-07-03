@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --primary-bg: #0a0a0f;
+  --secondary-bg: #0d1117;
+  --card-bg: rgba(13, 17, 23, 0.75);
+  --accent-blue: #1e90ff;
+  --accent-cyan: #00f5ff;
+  --text-primary: #f0f6fc;
+  --text-secondary: #8b949e;
+  --danger: #ff4d6d;
+  --success: #00e676;
+  --warning: #ffb800;
+  --border: #1c2333;
+  --glow-blue: rgba(30, 144, 255, 0.15);
+  --glow-cyan: rgba(0, 245, 255, 0.12);
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
